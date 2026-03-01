@@ -65,7 +65,7 @@ if sys.platform == "win32":
         _gst_env, _dll_dirs = _gst_env_fn()
         os.environ.update(_gst_env)
         _pythonpath = _gst_env.get("GST_PYTHONPATH_1_0", "")
-        if _pythonpath and _pythonpath not in sys.path:
+        if _pythonpath:
             sys.path.insert(0, _pythonpath)
         for _dll_dir in _dll_dirs.split(os.pathsep):
             if _dll_dir and os.path.isdir(_dll_dir):
