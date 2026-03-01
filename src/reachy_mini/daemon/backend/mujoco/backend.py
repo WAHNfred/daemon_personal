@@ -21,7 +21,6 @@ import numpy as np
 import numpy.typing as npt
 
 import reachy_mini
-from reachy_mini.media.gstreamer_udp_camera import GStreamerUDPCamera
 
 from ..abstract import Backend, MotorControlMode
 from .utils import (
@@ -135,6 +134,8 @@ class MujocoBackend(Backend):
 
         Capture the image from the virtual camera_name and send it over UDP to the port or over WebSocket to the ws_uri.
         """
+        from reachy_mini.media.gstreamer_udp_camera import GStreamerUDPCamera
+
         camera_size = CAMERA_SIZES[camera_name]
         frame_sender = GStreamerUDPCamera(
             width=camera_size[0],

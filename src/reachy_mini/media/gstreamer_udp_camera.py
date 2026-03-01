@@ -4,11 +4,33 @@ This module provides a class to send frames over UDP using GStreamer.
 """
 
 import logging
+import os
+import sys
 from threading import Thread
 from typing import Optional
 
 import numpy as np
 import numpy.typing as npt
+
+# On Windows, Python 3.8+ does not search PATH for DLLs.
+# Register GStreamer DLL directories explicitly before importing gi.
+if sys.platform == "win32":
+    try:
+        from gstreamer_libs import gstreamer_env as _gst_env_fn
+
+        _gst_env, _dll_dirs = _gst_env_fn()
+        os.environ.update(_gst_env)
+        _pythonpath = _gst_env.get("GST_PYTHONPATH_1_0", "")
+        if _pythonpath and _pythonpath not in sys.path:
+            sys.path.insert(0, _pythonpath)
+        for _dll_dir in _dll_dirs.split(os.pathsep):
+            if _dll_dir and os.path.isdir(_dll_dir):
+                try:
+                    os.add_dll_directory(_dll_dir)
+                except OSError:
+                    pass
+    except ImportError:
+        pass
 
 try:
     import gi
