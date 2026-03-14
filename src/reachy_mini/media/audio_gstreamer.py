@@ -105,7 +105,9 @@ class GStreamerAudio(AudioBase):
         self._thread_bus_calls = Thread(target=lambda: self._loop.run(), daemon=True)
         self._thread_bus_calls.start()
 
-        # self._id_audio_card = get_respeaker_card_number()
+        # Resolve audio device IDs once at startup to avoid repeated ~8s DeviceMonitor calls.
+        self._sink_device_id: Optional[str] = self._get_audio_device("Sink")
+        self._source_device_id: Optional[str] = self._get_audio_device("Source")
 
         self._pipeline_record = Gst.Pipeline.new("audio_recorder")
         self._appsink_audio: Optional[GstApp] = None
@@ -134,7 +136,7 @@ class GStreamerAudio(AudioBase):
 
         audiosrc: Optional[Gst.Element] = None
 
-        id_audio_card = self._get_audio_device("Source")
+        id_audio_card = self._source_device_id
 
         if id_audio_card is None:
             audiosrc = Gst.ElementFactory.make("autoaudiosrc")  # use default mic
@@ -206,7 +208,7 @@ class GStreamerAudio(AudioBase):
 
         audiosink: Optional[Gst.Element] = None
 
-        id_audio_card = self._get_audio_device("Sink")
+        id_audio_card = self._sink_device_id
 
         if id_audio_card is None:
             audiosink = Gst.ElementFactory.make("autoaudiosink")  # use default speaker
@@ -376,24 +378,36 @@ class GStreamerAudio(AudioBase):
             audiosink.set_property("device", "reachymini_audio_sink")
             self.logger.info("Using audio device reachymini_audio_sink for playback.")
         elif platform.system() == "Windows":
-            id_audio_card = self._get_audio_device("Sink")
-            audiosink = Gst.ElementFactory.make("wasapi2sink")
-            audiosink.set_property("device", id_audio_card)
-            self.logger.info(
-                f"Using audio device {id_audio_card} for playback on Windows."
-            )
+            id_audio_card = self._sink_device_id
+            if id_audio_card is None:
+                audiosink = Gst.ElementFactory.make("autoaudiosink")
+                self.logger.info("No Reachy Mini audio device found; using autoaudiosink on Windows.")
+            else:
+                audiosink = Gst.ElementFactory.make("wasapi2sink")
+                audiosink.set_property("device", id_audio_card)
+                self.logger.info(
+                    f"Using audio device {id_audio_card} for playback on Windows."
+                )
         elif platform.system() == "Darwin":
-            id_audio_card = self._get_audio_device("Sink")
-            audiosink = Gst.ElementFactory.make("osxaudiosink")
-            audiosink.set_property("unique-id", id_audio_card)
-            self.logger.info(
-                f"Using audio device {id_audio_card} for playback on macOS."
-            )
+            id_audio_card = self._sink_device_id
+            if id_audio_card is None:
+                audiosink = Gst.ElementFactory.make("autoaudiosink")
+                self.logger.info("No Reachy Mini audio device found; using autoaudiosink on macOS.")
+            else:
+                audiosink = Gst.ElementFactory.make("osxaudiosink")
+                audiosink.set_property("unique-id", id_audio_card)
+                self.logger.info(
+                    f"Using audio device {id_audio_card} for playback on macOS."
+                )
         else:
-            id_audio_card = self._get_audio_device("Sink")
-            audiosink = Gst.ElementFactory.make("pulsesink")
-            audiosink.set_property("device", f"{id_audio_card}")
-            self.logger.info(f"Using audio device {id_audio_card} for playback.")
+            id_audio_card = self._sink_device_id
+            if id_audio_card is None:
+                audiosink = Gst.ElementFactory.make("autoaudiosink")
+                self.logger.info("No Reachy Mini audio device found; using autoaudiosink.")
+            else:
+                audiosink = Gst.ElementFactory.make("pulsesink")
+                audiosink.set_property("device", f"{id_audio_card}")
+                self.logger.info(f"Using audio device {id_audio_card} for playback.")
 
         playbin = Gst.ElementFactory.make("playbin", "player")
         if not playbin:
