@@ -26,6 +26,7 @@ from ..models import AnyPose, FullBodyTarget
 
 move_tasks: dict[UUID, asyncio.Task[None]] = {}
 move_listeners: list[WebSocket] = []
+_recorded_moves_cache: dict[str, RecordedMoves] = {}
 
 
 router = APIRouter(prefix="/move")
@@ -161,13 +162,19 @@ async def play_goto_sleep(backend: Backend = Depends(get_backend)) -> MoveUUID:
     return create_move_task(backend.goto_sleep())
 
 
+def _get_recorded_moves(dataset_name: str) -> RecordedMoves:
+    if dataset_name not in _recorded_moves_cache:
+        _recorded_moves_cache[dataset_name] = RecordedMoves(dataset_name)
+    return _recorded_moves_cache[dataset_name]
+
+
 @router.get("/recorded-move-datasets/list/{dataset_name:path}")
 async def list_recorded_move_dataset(
     dataset_name: str,
 ) -> list[str]:
     """List available recorded moves in a dataset."""
     try:
-        moves = RecordedMoves(dataset_name)
+        moves = _get_recorded_moves(dataset_name)
     except RepositoryNotFoundError as e:
         raise HTTPException(status_code=404, detail=str(e))
 
@@ -182,7 +189,7 @@ async def play_recorded_move_dataset(
 ) -> MoveUUID:
     """Request the robot to play a predefined recorded move from a dataset."""
     try:
-        recorded_moves = RecordedMoves(dataset_name)
+        recorded_moves = _get_recorded_moves(dataset_name)
     except RepositoryNotFoundError as e:
         raise HTTPException(status_code=404, detail=str(e))
     try:
