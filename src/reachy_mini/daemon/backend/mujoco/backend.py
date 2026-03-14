@@ -8,6 +8,8 @@ It includes methods for running the simulation, getting joint positions, and con
 
 import json
 import logging
+import os
+import sys
 import time
 from dataclasses import dataclass
 from importlib.resources import files
@@ -15,8 +17,23 @@ from threading import Thread
 from typing import Annotated, Any
 
 import log_throttling
+
+# On Windows, GStreamer adds its DLL directories to PATH via .pth files at Python startup.
+# These GStreamer DLLs conflict with MuJoCo's native dependencies, causing a silent hang
+# during import. Strip GStreamer from PATH before importing MuJoCo, then restore it.
+if sys.platform == "win32":
+    _orig_path = os.environ.get("PATH", "")
+    os.environ["PATH"] = ";".join(
+        p for p in _orig_path.split(";")
+        if "gstream" not in p.lower() and "gst" not in p.lower()
+    )
+
 import mujoco
 import mujoco.viewer
+
+if sys.platform == "win32":
+    os.environ["PATH"] = _orig_path
+
 import numpy as np
 import numpy.typing as npt
 
