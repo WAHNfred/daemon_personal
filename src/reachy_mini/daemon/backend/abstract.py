@@ -422,10 +422,14 @@ class Backend:
                 t = time.time() - t0
 
                 head, antennas, body_yaw = move.evaluate(t)
+                # Update head pose and body_yaw together before signalling IK,
+                # so the simulation loop never sees a mismatched (new pose, old yaw) state.
                 if head is not None:
-                    self.set_target_head_pose(head)
+                    self.target_head_pose = head
                 if body_yaw is not None:
-                    self.set_target_body_yaw(body_yaw)
+                    self.target_body_yaw = body_yaw
+                if head is not None or body_yaw is not None:
+                    self.ik_required = True
                 if antennas is not None:
                     self.set_target_antenna_joint_positions(antennas)
 
