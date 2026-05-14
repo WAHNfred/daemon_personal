@@ -261,3 +261,25 @@ src/reachy_mini/tools/camera_calibration/images/*
 src/reachy_mini/tools/camera_calibration/images_for_crop_analysis/*
 src/reachy_mini/tools/camera_calibration/images_for_crop_analysis_lite/*
 src/reachy_mini/tools/camera_calibration/*.yaml
+# ---- Lokale Eigen-Konfiguration (Fork-Workflow Manfred) ----
+# Tools / IDE / Workspaces
+*.code-workspace
+.app_metadata/
+
+# Claude Code-State (Auth, Permissions, Worktrees)
+.claude/settings.local.json
+.claude/worktrees/
+
+# graphify-Output (regenerierbar, groß)
+graphify-out/
+src/reachy_mini/graphify-out/
+
+# Lokale Hardware-/IoT-Konfigs
+devices.json
+snapshot.json
+tinytuya.json
+tuya-raw.json
+
+# Start-Skripte für lokale Toolchains
+start_claude.bat
+start_claude.ps1
