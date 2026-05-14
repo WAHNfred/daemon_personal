@@ -1,0 +1,43 @@
+From 570fce9ecf9b4db011e45d586dcb16d1f256f4ba Mon Sep 17 00:00:00 2001
+From: Manfred Schneider <schneider.manfred@gmx.net>
+Date: Sat, 14 Mar 2026 12:49:58 +0100
+Subject: [PATCH 5/6] fix: prevent IK race condition in play_move
+
+set_target_head_pose and set_target_body_yaw each independently set
+ik_required=True, so the MuJoCo simulation loop (running at 50 Hz in a
+separate thread) could fire the IK solver between the two calls, seeing
+the new head pose with the old body_yaw. This causes spurious IK
+failures reported as "Collision detected or head pose not achievable!"
+
+Fix by writing both fields directly and setting ik_required=True only
+once after both are updated.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>
+---
+ src/reachy_mini/daemon/backend/abstract.py | 8 ++++++--
+ 1 file changed, 6 insertions(+), 2 deletions(-)
+
+diff --git a/src/reachy_mini/daemon/backend/abstract.py b/src/reachy_mini/daemon/backend/abstract.py
+index fae97d7e..02511a5b 100644
+--- a/src/reachy_mini/daemon/backend/abstract.py
++++ b/src/reachy_mini/daemon/backend/abstract.py
+@@ -422,10 +422,14 @@ class Backend:
+                 t = time.time() - t0
+ 
+                 head, antennas, body_yaw = move.evaluate(t)
++                # Update head pose and body_yaw together before signalling IK,
++                # so the simulation loop never sees a mismatched (new pose, old yaw) state.
+                 if head is not None:
+-                    self.set_target_head_pose(head)
++                    self.target_head_pose = head
+                 if body_yaw is not None:
+-                    self.set_target_body_yaw(body_yaw)
++                    self.target_body_yaw = body_yaw
++                if head is not None or body_yaw is not None:
++                    self.ik_required = True
+                 if antennas is not None:
+                     self.set_target_antenna_joint_positions(antennas)
+ 
+-- 
+2.53.0.windows.1
+

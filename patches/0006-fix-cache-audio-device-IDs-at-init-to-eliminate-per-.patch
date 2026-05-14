@@ -1,0 +1,108 @@
+From 111a95d071a9b23468d006e6bd42dfb1e19b6f25 Mon Sep 17 00:00:00 2001
+From: Manfred Schneider <schneider.manfred@gmx.net>
+Date: Sat, 14 Mar 2026 13:01:01 +0100
+Subject: [PATCH 6/6] fix: cache audio device IDs at init to eliminate per-call
+ DeviceMonitor overhead
+
+Gst.DeviceMonitor creation took ~8s on Windows, and play_sound() was
+calling _get_audio_device("Sink") on every emotion sound playback.
+Resolve sink and source device IDs once during __init__ and reuse the
+cached values in _init_pipeline_record, _init_pipeline_playback, and
+play_sound(). Also fix the Windows/macOS play_sound() fallback to use
+autoaudiosink instead of wasapi2sink/osxaudiosink with device=None when
+no Reachy Mini audio device is found.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>
+---
+ src/reachy_mini/media/audio_gstreamer.py | 52 +++++++++++++++---------
+ 1 file changed, 33 insertions(+), 19 deletions(-)
+
+diff --git a/src/reachy_mini/media/audio_gstreamer.py b/src/reachy_mini/media/audio_gstreamer.py
+index 417aa914..b9cf780f 100644
+--- a/src/reachy_mini/media/audio_gstreamer.py
++++ b/src/reachy_mini/media/audio_gstreamer.py
+@@ -105,7 +105,9 @@ class GStreamerAudio(AudioBase):
+         self._thread_bus_calls = Thread(target=lambda: self._loop.run(), daemon=True)
+         self._thread_bus_calls.start()
+ 
+-        # self._id_audio_card = get_respeaker_card_number()
++        # Resolve audio device IDs once at startup to avoid repeated ~8s DeviceMonitor calls.
++        self._sink_device_id: Optional[str] = self._get_audio_device("Sink")
++        self._source_device_id: Optional[str] = self._get_audio_device("Source")
+ 
+         self._pipeline_record = Gst.Pipeline.new("audio_recorder")
+         self._appsink_audio: Optional[GstApp] = None
+@@ -134,7 +136,7 @@ class GStreamerAudio(AudioBase):
+ 
+         audiosrc: Optional[Gst.Element] = None
+ 
+-        id_audio_card = self._get_audio_device("Source")
++        id_audio_card = self._source_device_id
+ 
+         if id_audio_card is None:
+             audiosrc = Gst.ElementFactory.make("autoaudiosrc")  # use default mic
+@@ -206,7 +208,7 @@ class GStreamerAudio(AudioBase):
+ 
+         audiosink: Optional[Gst.Element] = None
+ 
+-        id_audio_card = self._get_audio_device("Sink")
++        id_audio_card = self._sink_device_id
+ 
+         if id_audio_card is None:
+             audiosink = Gst.ElementFactory.make("autoaudiosink")  # use default speaker
+@@ -376,24 +378,36 @@ class GStreamerAudio(AudioBase):
+             audiosink.set_property("device", "reachymini_audio_sink")
+             self.logger.info("Using audio device reachymini_audio_sink for playback.")
+         elif platform.system() == "Windows":
+-            id_audio_card = self._get_audio_device("Sink")
+-            audiosink = Gst.ElementFactory.make("wasapi2sink")
+-            audiosink.set_property("device", id_audio_card)
+-            self.logger.info(
+-                f"Using audio device {id_audio_card} for playback on Windows."
+-            )
++            id_audio_card = self._sink_device_id
++            if id_audio_card is None:
++                audiosink = Gst.ElementFactory.make("autoaudiosink")
++                self.logger.info("No Reachy Mini audio device found; using autoaudiosink on Windows.")
++            else:
++                audiosink = Gst.ElementFactory.make("wasapi2sink")
++                audiosink.set_property("device", id_audio_card)
++                self.logger.info(
++                    f"Using audio device {id_audio_card} for playback on Windows."
++                )
+         elif platform.system() == "Darwin":
+-            id_audio_card = self._get_audio_device("Sink")
+-            audiosink = Gst.ElementFactory.make("osxaudiosink")
+-            audiosink.set_property("unique-id", id_audio_card)
+-            self.logger.info(
+-                f"Using audio device {id_audio_card} for playback on macOS."
+-            )
++            id_audio_card = self._sink_device_id
++            if id_audio_card is None:
++                audiosink = Gst.ElementFactory.make("autoaudiosink")
++                self.logger.info("No Reachy Mini audio device found; using autoaudiosink on macOS.")
++            else:
++                audiosink = Gst.ElementFactory.make("osxaudiosink")
++                audiosink.set_property("unique-id", id_audio_card)
++                self.logger.info(
++                    f"Using audio device {id_audio_card} for playback on macOS."
++                )
+         else:
+-            id_audio_card = self._get_audio_device("Sink")
+-            audiosink = Gst.ElementFactory.make("pulsesink")
+-            audiosink.set_property("device", f"{id_audio_card}")
+-            self.logger.info(f"Using audio device {id_audio_card} for playback.")
++            id_audio_card = self._sink_device_id
++            if id_audio_card is None:
++                audiosink = Gst.ElementFactory.make("autoaudiosink")
++                self.logger.info("No Reachy Mini audio device found; using autoaudiosink.")
++            else:
++                audiosink = Gst.ElementFactory.make("pulsesink")
++                audiosink.set_property("device", f"{id_audio_card}")
++                self.logger.info(f"Using audio device {id_audio_card} for playback.")
+ 
+         playbin = Gst.ElementFactory.make("playbin", "player")
+         if not playbin:
+-- 
+2.53.0.windows.1
+

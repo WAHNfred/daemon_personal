@@ -1,0 +1,113 @@
+From 5db556c52d81f98899ade9dd744a1d793ea24ccc Mon Sep 17 00:00:00 2001
+From: Manfred Schneider <schneider.manfred@gmx.net>
+Date: Sun, 1 Mar 2026 11:29:23 +0100
+Subject: [PATCH 1/6] fix: enable MuJoCo simulation on Windows
+
+---
+ .../daemon/backend/mujoco/backend.py          |  3 ++-
+ src/reachy_mini/media/audio_gstreamer.py      | 21 ++++++++++++++++++
+ src/reachy_mini/media/gstreamer_udp_camera.py | 22 +++++++++++++++++++
+ 3 files changed, 45 insertions(+), 1 deletion(-)
+
+diff --git a/src/reachy_mini/daemon/backend/mujoco/backend.py b/src/reachy_mini/daemon/backend/mujoco/backend.py
+index c4225f27..0764b7fc 100644
+--- a/src/reachy_mini/daemon/backend/mujoco/backend.py
++++ b/src/reachy_mini/daemon/backend/mujoco/backend.py
+@@ -21,7 +21,6 @@ import numpy as np
+ import numpy.typing as npt
+ 
+ import reachy_mini
+-from reachy_mini.media.gstreamer_udp_camera import GStreamerUDPCamera
+ 
+ from ..abstract import Backend, MotorControlMode
+ from .utils import (
+@@ -135,6 +134,8 @@ class MujocoBackend(Backend):
+ 
+         Capture the image from the virtual camera_name and send it over UDP to the port or over WebSocket to the ws_uri.
+         """
++        from reachy_mini.media.gstreamer_udp_camera import GStreamerUDPCamera
++
+         camera_size = CAMERA_SIZES[camera_name]
+         frame_sender = GStreamerUDPCamera(
+             width=camera_size[0],
+diff --git a/src/reachy_mini/media/audio_gstreamer.py b/src/reachy_mini/media/audio_gstreamer.py
+index bd865255..f64288f6 100644
+--- a/src/reachy_mini/media/audio_gstreamer.py
++++ b/src/reachy_mini/media/audio_gstreamer.py
+@@ -44,6 +44,7 @@ Example usage via MediaManager:
+ 
+ import os
+ import platform
++import sys
+ from threading import Thread
+ from typing import Optional
+ 
+@@ -55,6 +56,26 @@ from reachy_mini.media.audio_utils import (
+ )
+ from reachy_mini.utils.constants import ASSETS_ROOT_PATH
+ 
++# On Windows, Python 3.8+ does not search PATH for DLLs.
++# Register GStreamer DLL directories explicitly before importing gi.
++if sys.platform == "win32":
++    try:
++        from gstreamer_libs import gstreamer_env as _gst_env_fn
++
++        _gst_env, _dll_dirs = _gst_env_fn()
++        os.environ.update(_gst_env)
++        _pythonpath = _gst_env.get("GST_PYTHONPATH_1_0", "")
++        if _pythonpath and _pythonpath not in sys.path:
++            sys.path.insert(0, _pythonpath)
++        for _dll_dir in _dll_dirs.split(os.pathsep):
++            if _dll_dir and os.path.isdir(_dll_dir):
++                try:
++                    os.add_dll_directory(_dll_dir)
++                except OSError:
++                    pass
++    except ImportError:
++        pass
++
+ try:
+     import gi
+ except ImportError as e:
+diff --git a/src/reachy_mini/media/gstreamer_udp_camera.py b/src/reachy_mini/media/gstreamer_udp_camera.py
+index 4d9a4f2a..46aa700b 100644
+--- a/src/reachy_mini/media/gstreamer_udp_camera.py
++++ b/src/reachy_mini/media/gstreamer_udp_camera.py
+@@ -4,12 +4,34 @@ This module provides a class to send frames over UDP using GStreamer.
+ """
+ 
+ import logging
++import os
++import sys
+ from threading import Thread
+ from typing import Optional
+ 
+ import numpy as np
+ import numpy.typing as npt
+ 
++# On Windows, Python 3.8+ does not search PATH for DLLs.
++# Register GStreamer DLL directories explicitly before importing gi.
++if sys.platform == "win32":
++    try:
++        from gstreamer_libs import gstreamer_env as _gst_env_fn
++
++        _gst_env, _dll_dirs = _gst_env_fn()
++        os.environ.update(_gst_env)
++        _pythonpath = _gst_env.get("GST_PYTHONPATH_1_0", "")
++        if _pythonpath and _pythonpath not in sys.path:
++            sys.path.insert(0, _pythonpath)
++        for _dll_dir in _dll_dirs.split(os.pathsep):
++            if _dll_dir and os.path.isdir(_dll_dir):
++                try:
++                    os.add_dll_directory(_dll_dir)
++                except OSError:
++                    pass
++    except ImportError:
++        pass
++
+ try:
+     import gi
+ except ImportError as e:
+-- 
+2.53.0.windows.1
+

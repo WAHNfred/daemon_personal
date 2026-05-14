@@ -1,0 +1,47 @@
+From 8702d8442863653359b40507bb7fefe539953b23 Mon Sep 17 00:00:00 2001
+From: Manfred Schneider <schneider.manfred@gmx.net>
+Date: Sun, 1 Mar 2026 11:36:47 +0100
+Subject: [PATCH 2/6] fix: always insert gstreamer_python path at front of
+ sys.path
+
+The gstreamer_python package appends its site-packages path via a .pth
+file, placing it after the regular site-packages in sys.path. This
+caused Python to find the broken system gi/_gi.pyd first instead of
+the bundled one. Always insert the path at position 0 to ensure the
+correct gi is loaded.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>
+---
+ src/reachy_mini/media/audio_gstreamer.py      | 2 +-
+ src/reachy_mini/media/gstreamer_udp_camera.py | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/src/reachy_mini/media/audio_gstreamer.py b/src/reachy_mini/media/audio_gstreamer.py
+index f64288f6..417aa914 100644
+--- a/src/reachy_mini/media/audio_gstreamer.py
++++ b/src/reachy_mini/media/audio_gstreamer.py
+@@ -65,7 +65,7 @@ if sys.platform == "win32":
+         _gst_env, _dll_dirs = _gst_env_fn()
+         os.environ.update(_gst_env)
+         _pythonpath = _gst_env.get("GST_PYTHONPATH_1_0", "")
+-        if _pythonpath and _pythonpath not in sys.path:
++        if _pythonpath:
+             sys.path.insert(0, _pythonpath)
+         for _dll_dir in _dll_dirs.split(os.pathsep):
+             if _dll_dir and os.path.isdir(_dll_dir):
+diff --git a/src/reachy_mini/media/gstreamer_udp_camera.py b/src/reachy_mini/media/gstreamer_udp_camera.py
+index 46aa700b..d3159f68 100644
+--- a/src/reachy_mini/media/gstreamer_udp_camera.py
++++ b/src/reachy_mini/media/gstreamer_udp_camera.py
+@@ -21,7 +21,7 @@ if sys.platform == "win32":
+         _gst_env, _dll_dirs = _gst_env_fn()
+         os.environ.update(_gst_env)
+         _pythonpath = _gst_env.get("GST_PYTHONPATH_1_0", "")
+-        if _pythonpath and _pythonpath not in sys.path:
++        if _pythonpath:
+             sys.path.insert(0, _pythonpath)
+         for _dll_dir in _dll_dirs.split(os.pathsep):
+             if _dll_dir and os.path.isdir(_dll_dir):
+-- 
+2.53.0.windows.1
+

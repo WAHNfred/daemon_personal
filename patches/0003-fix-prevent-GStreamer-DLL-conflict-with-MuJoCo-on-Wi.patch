@@ -1,0 +1,57 @@
+From 37711e1c29ce04a30ce9271e3a18654826c99c07 Mon Sep 17 00:00:00 2001
+From: Manfred Schneider <schneider.manfred@gmx.net>
+Date: Sat, 14 Mar 2026 12:37:57 +0100
+Subject: [PATCH 3/6] fix: prevent GStreamer DLL conflict with MuJoCo on
+ Windows
+
+GStreamer packages add their DLL directories to the Windows PATH via
+.pth files at Python startup. These DLLs conflict with MuJoCo's native
+dependencies, causing a completely silent hang when `import mujoco` is
+executed. Temporarily strip GStreamer directories from PATH before
+importing MuJoCo, then restore PATH afterwards so GStreamer still works.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>
+---
+ .../daemon/backend/mujoco/backend.py            | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+
+diff --git a/src/reachy_mini/daemon/backend/mujoco/backend.py b/src/reachy_mini/daemon/backend/mujoco/backend.py
+index 0764b7fc..d35d8506 100644
+--- a/src/reachy_mini/daemon/backend/mujoco/backend.py
++++ b/src/reachy_mini/daemon/backend/mujoco/backend.py
+@@ -8,6 +8,8 @@ It includes methods for running the simulation, getting joint positions, and con
+ 
+ import json
+ import logging
++import os
++import sys
+ import time
+ from dataclasses import dataclass
+ from importlib.resources import files
+@@ -15,8 +17,23 @@ from threading import Thread
+ from typing import Annotated, Any
+ 
+ import log_throttling
++
++# On Windows, GStreamer adds its DLL directories to PATH via .pth files at Python startup.
++# These GStreamer DLLs conflict with MuJoCo's native dependencies, causing a silent hang
++# during import. Strip GStreamer from PATH before importing MuJoCo, then restore it.
++if sys.platform == "win32":
++    _orig_path = os.environ.get("PATH", "")
++    os.environ["PATH"] = ";".join(
++        p for p in _orig_path.split(";")
++        if "gstream" not in p.lower() and "gst" not in p.lower()
++    )
++
+ import mujoco
+ import mujoco.viewer
++
++if sys.platform == "win32":
++    os.environ["PATH"] = _orig_path
++
+ import numpy as np
+ import numpy.typing as npt
+ 
+-- 
+2.53.0.windows.1
+
