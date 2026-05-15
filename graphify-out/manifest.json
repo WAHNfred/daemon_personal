@@ -1,0 +1,758 @@
+{
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\reachy_mini.py": {
+    "mtime": 1772219120.3418756,
+    "hash": "6bc0b425efca3db703894224e24299ac"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\__init__.py": {
+    "mtime": 1772219120.283911,
+    "hash": "e78e93e00f2efbba9839622e4ec3d1e3"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\app.py": {
+    "mtime": 1772219120.283911,
+    "hash": "e885030ff317dedac36399c65aa6229b"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\assistant.py": {
+    "mtime": 1772219120.283911,
+    "hash": "5d81553845aa65af7aae30d7bd86dfb8"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\fork_conversation.py": {
+    "mtime": 1772219120.283911,
+    "hash": "89a301a569744a8a7c17795eb3a5b4ac"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\manager.py": {
+    "mtime": 1772219120.283911,
+    "hash": "71bdeae2e1f4e724483ae4b4c84ea577"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\utils.py": {
+    "mtime": 1770385326.8673732,
+    "hash": "7806e667638a5cc33d8c87b574a8f7bf"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\__init__.py": {
+    "mtime": 1770385326.840965,
+    "hash": "314b6ad3ec54ddbfdee0d733967b803e"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\sources\\app_update_checker.py": {
+    "mtime": 1772219120.283911,
+    "hash": "d2c4d0c9e4ccf542e6ee00f5ab0747b3"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\sources\\hf_auth.py": {
+    "mtime": 1772219120.283911,
+    "hash": "c36cfb6ad880ec4889f8ffb9becbbbae"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\sources\\hf_space.py": {
+    "mtime": 1770385326.8552551,
+    "hash": "d35053f118ee578df9684e6715dc89dd"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\sources\\local_common_venv.py": {
+    "mtime": 1772219120.283911,
+    "hash": "0cc389d01d8d5bdf6558f01c1879c64c"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\apps\\sources\\__init__.py": {
+    "mtime": 1770385326.8552551,
+    "hash": "12756e5a99f557e32efb88a93c840427"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\daemon.py": {
+    "mtime": 1772219120.3157632,
+    "hash": "70c6796e1c385f3fccfe2e5d3da36e29"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\utils.py": {
+    "mtime": 1770385326.9490583,
+    "hash": "5f2a7476c469265ca904c122c3f1e5b0"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\__init__.py": {
+    "mtime": 1770385326.89239,
+    "hash": "5cf1c5ae1c9bf8b5e72e8be9718baa83"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\bg_job_register.py": {
+    "mtime": 1770385326.8934128,
+    "hash": "17ef2fbcc031e722cb6b1918240c7052"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dependencies.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "a766930ed238ee8f6c870b6a09a3ab30"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\main.py": {
+    "mtime": 1778685986.5726268,
+    "hash": "6be85e07389cb934b7e8e5aaed29ce19"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\models.py": {
+    "mtime": 1772219120.299708,
+    "hash": "bbf249caf903aedd467e83c30f89699f"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\__init__.py": {
+    "mtime": 1770385326.8929014,
+    "hash": "c5f09643e7aa05e761d3f6ac5b0f5abe"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\apps.js": {
+    "mtime": 1772219120.283911,
+    "hash": "e6033d4a9d80c881471f8d01acf411fa"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\appstore.js": {
+    "mtime": 1770385326.91744,
+    "hash": "47aa9af2c0c8cbf36d1ac4b6b6c455ba"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\daemon.js": {
+    "mtime": 1770385326.91744,
+    "hash": "2d2a1339748aa566d9c7334516c80474"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\health_check.js": {
+    "mtime": 1770385326.91744,
+    "hash": "183df88abba151f0bc852d0470363587"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\hf_auth.js": {
+    "mtime": 1770385326.91744,
+    "hash": "61067f9fa65a4e4a670dbd6ad2b3986c"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\logs.js": {
+    "mtime": 1770385326.91744,
+    "hash": "f4331b45000ccc51ea26dca6d54f4658"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\move_player.js": {
+    "mtime": 1770385326.91744,
+    "hash": "1b0bb6046deb91894a0c3b5491c75b7f"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\notification.js": {
+    "mtime": 1770385326.91744,
+    "hash": "7c03b2d2c6c5e2083d2a18b9cc99e07e"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\update.js": {
+    "mtime": 1770385326.91744,
+    "hash": "32a43c1fef809cd050d7378a26c536fd"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\volume_control.js": {
+    "mtime": 1772219120.283911,
+    "hash": "51e86b33af30d2576f6d33ab991c0108"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\wifi.js": {
+    "mtime": 1770385326.91744,
+    "hash": "59da353e260d56b60ec5d19b8ad7200f"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\static\\js\\3rdparty\\gstwebrtc-api-2.0.0.min.js": {
+    "mtime": 1770385326.91744,
+    "hash": "a5de95afac51e58659e8360f39be5ca6"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\tailwindcss\\postcss.config.js": {
+    "mtime": 1770385326.91744,
+    "hash": "762a94d1749c8e97eebf3f94102e8eb2"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\tailwindcss\\tailwind.config.js": {
+    "mtime": 1770385326.91744,
+    "hash": "57b3833d97ab289723b4aa8ccc8ec4d2"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\apps.py": {
+    "mtime": 1772219120.299708,
+    "hash": "cb865e912074a519ae2578733f989f2d"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\cache.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "c44243e913535cb573486c3124615fe6"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\daemon.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "d6cc53d98d6c2dccff131a5f0bd684b4"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\first_wake_up.py": {
+    "mtime": 1778685986.573629,
+    "hash": "a34f3dabf451912a63a46db5ff4e0a43"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\hf_auth.py": {
+    "mtime": 1772219120.299708,
+    "hash": "f3a07dc5a8a027568f6750e7f5f39f24"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\kinematics.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "1c5dc4ab9741b0389289a6bff1c27bee"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\logs.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "a6982a9dcaf0b1617112a7b1f145ecae"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\motors.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "d11d13d3b7aa4864f750d6b26f9d8c4b"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\move.py": {
+    "mtime": 1778685990.920925,
+    "hash": "b33ebe0f55c6dc5f831dde6a1a36c494"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\state.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "960d4fc99ba3db7e4b7fddcc4965de70"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\update.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "891f97a5289f6590cfbf4ea1e4d317e8"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\volume.py": {
+    "mtime": 1778685986.5801601,
+    "hash": "d4d4c004c4ba91513390f0f7a7a6ea8d"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\volume_control.py": {
+    "mtime": 1772219120.299708,
+    "hash": "c0b1c1a90d4dd384d0a2aadfc7356feb"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\volume_control_linux.py": {
+    "mtime": 1778685986.5831635,
+    "hash": "54a39fca6c5741156e963b0cfbfe6568"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\volume_control_macos.py": {
+    "mtime": 1772219120.299708,
+    "hash": "441bdd1c5ebc6112a0840fe49fe13f72"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\volume_control_windows.py": {
+    "mtime": 1772219120.299708,
+    "hash": "990da379b72587395f3e91733f0b3c17"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\wifi_config.py": {
+    "mtime": 1772219120.299708,
+    "hash": "4f294c30c996c7fb1fef1fdbc9191ca6"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\routers\\__init__.py": {
+    "mtime": 1772219120.299708,
+    "hash": "19134f26f3865e56e16e863ba06d75dd"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\services\\__init__.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "2ad12af518deffee4db78ab9f41d3a53"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\services\\bluetooth\\bluetooth_service.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "7cb22d35919b22d9690950fb0b734943"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\services\\gpio_shutdown\\shutdown_monitor.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "5e3c3d0e519028dfb366142e8181c3b2"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\services\\gpio_shutdown\\__init__.py": {
+    "mtime": 1770385326.9333885,
+    "hash": "3c335739d725bad628422426ebec5cfd"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\backend\\abstract.py": {
+    "mtime": 1778685992.011613,
+    "hash": "f522d0492dd0e69860cc9b5d37cfc543"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\backend\\__init__.py": {
+    "mtime": 1770385326.9490583,
+    "hash": "e8cce2e093cde6832fbaa231e2fed3ee"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\backend\\mockup_sim\\backend.py": {
+    "mtime": 1772219120.3157632,
+    "hash": "3b2721c00fca5acf95fe7bb4e91a93b2"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\backend\\mockup_sim\\__init__.py": {
+    "mtime": 1770385326.9490583,
+    "hash": "69bb403bf4577414dc928e127580a619"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\backend\\mujoco\\backend.py": {
+    "mtime": 1778685989.8351152,
+    "hash": "502dbe7587ac99e1f4941b18ddff7cc7"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\backend\\mujoco\\utils.py": {
+    "mtime": 1770385326.9490583,
+    "hash": "122c36b51517c3329484b25d5c61c3f2"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\backend\\mujoco\\__init__.py": {
+    "mtime": 1770385326.9490583,
+    "hash": "eec9404020b7d25790fbb91705283be6"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\backend\\robot\\backend.py": {
+    "mtime": 1772219120.3157632,
+    "hash": "464ed027eb4a29c3da099d31a15d5cea"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\backend\\robot\\__init__.py": {
+    "mtime": 1770385326.9490583,
+    "hash": "f1c4ff01bbfac628d292f657a06b5ced"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\descriptions\\reachy_mini\\mjcf\\assets\\collision\\README.m": {
+    "mtime": 1770385326.9756138,
+    "hash": "1a8dc7daf2d9f5922ae97a68cebba812"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\descriptions\\reachy_mini\\urdf\\assets\\collision\\README.m": {
+    "mtime": 1770385327.045781,
+    "hash": "1a8dc7daf2d9f5922ae97a68cebba812"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\io\\abstract.py": {
+    "mtime": 1770385327.1147227,
+    "hash": "f3f8b1db8a8123c56ecf966adb487cbf"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\io\\protocol.py": {
+    "mtime": 1770385327.1152349,
+    "hash": "44140e744a9d1f2fdbe85b78983e7417"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\io\\zenoh_client.py": {
+    "mtime": 1772219120.3157632,
+    "hash": "a9db8b6a824a07d8066243d631ada622"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\io\\zenoh_server.py": {
+    "mtime": 1770385327.1162577,
+    "hash": "677de5f9512f97935dd3647909107b16"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\io\\__init__.py": {
+    "mtime": 1770385327.1147227,
+    "hash": "1cc2a68f56d68c4c284ee7373903d0f6"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\kinematics\\analytical_kinematics.py": {
+    "mtime": 1772219120.3157632,
+    "hash": "ea95b9da45f437ed026539dd34116c91"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\kinematics\\nn_kinematics.py": {
+    "mtime": 1770385327.1183095,
+    "hash": "2417f01a53519af8219add24b5a83f2e"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\kinematics\\placo_kinematics.py": {
+    "mtime": 1770385327.1188228,
+    "hash": "c3217d9966e1a41821051861a3e8fc82"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\kinematics\\__init__.py": {
+    "mtime": 1770385327.1167715,
+    "hash": "ac9b6a0317c23f583bbb4e3230f51292"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\audio_base.py": {
+    "mtime": 1772219120.3283477,
+    "hash": "25c4750e887a2e574e30e5f565c376f9"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\audio_control_utils.py": {
+    "mtime": 1770385327.1203568,
+    "hash": "d30d15af688449a6a8733ee98e546bf3"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\audio_gstreamer.py": {
+    "mtime": 1778685993.0932367,
+    "hash": "426e5404fd12ba55e3ae06cbe176ffbc"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\audio_sounddevice.py": {
+    "mtime": 1772219120.3303585,
+    "hash": "ae204dd3339ed2f058aa7c0b2804c8ea"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\audio_utils.py": {
+    "mtime": 1770385327.1229603,
+    "hash": "b64c5132afcfb9c8952ed2ce7f914797"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\camera_base.py": {
+    "mtime": 1772219120.3318677,
+    "hash": "26fe9bc4b56ae19c269b05b956465606"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\camera_constants.py": {
+    "mtime": 1772219120.3318677,
+    "hash": "7926e4d3aaafbe368bee285e5609ad3b"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\camera_gstreamer.py": {
+    "mtime": 1778685997.1494038,
+    "hash": "b2dfaff8dc58690727a89f37fb62b7c1"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\camera_opencv.py": {
+    "mtime": 1772219120.3318677,
+    "hash": "c0b0373eea57e1146ee31eea16f15366"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\camera_utils.py": {
+    "mtime": 1770385327.1250148,
+    "hash": "ae50dee862becebb7c760214c0f02d58"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\central_signaling_relay.py": {
+    "mtime": 1772219120.3318677,
+    "hash": "aabac18be087be05aed211f52ed06997"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\gstreamer_udp_camera.py": {
+    "mtime": 1778685988.7706,
+    "hash": "3e232dd5057077f6881827e893f96673"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\media_manager.py": {
+    "mtime": 1772219120.3318677,
+    "hash": "0f702aee37f56551f4a89c273aa733e3"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\webrtc_client_gstreamer.py": {
+    "mtime": 1772219120.3318677,
+    "hash": "857dcdeb177487afff38289e827b266e"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\webrtc_daemon.py": {
+    "mtime": 1772219120.3418756,
+    "hash": "88f6bda50263e8ea3faacce0b2ec8164"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\webrtc_utils.py": {
+    "mtime": 1772219120.3418756,
+    "hash": "e87ea58cb288d08c68270b8d66c20837"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\media\\__init__.py": {
+    "mtime": 1772219120.3157632,
+    "hash": "cf968acb7868d105baa23a242bf271be"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\motion\\goto.py": {
+    "mtime": 1770385327.1255338,
+    "hash": "c0fc6299bade9d80e1a3a607fb250d57"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\motion\\move.py": {
+    "mtime": 1770385327.1255338,
+    "hash": "6ced30dadc4feccdbfb2462c0b1b49ba"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\motion\\recorded_move.py": {
+    "mtime": 1770385327.1255338,
+    "hash": "9fc55e3a0127e576e2fe1725bd66caeb"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\motion\\__init__.py": {
+    "mtime": 1770385327.1255338,
+    "hash": "7ea28a651b4bd48035985023859721f0"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\reflash_motors.py": {
+    "mtime": 1772219120.3475049,
+    "hash": "f803f234751f5a48fbf18f3d563867e6"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\scan_motors.py": {
+    "mtime": 1772219120.3475049,
+    "hash": "caa134486cd854547795025be84e8791"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\setup_motor.py": {
+    "mtime": 1770385327.1344712,
+    "hash": "71eb93be6dd434c76c09acb939af80e5"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\setup_motor_rpi.py": {
+    "mtime": 1770385327.1349828,
+    "hash": "45b6952a1dbc2aac811aa0f97c8adf74"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\camera_calibration\\acquire.py": {
+    "mtime": 1772219120.3418756,
+    "hash": "bb1153b057a77282215e98347b54a622"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\camera_calibration\\acquire_crop.py": {
+    "mtime": 1772219120.3418756,
+    "hash": "dd1f35efae21e348171a3d089ab62955"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\camera_calibration\\analyze_crop.py": {
+    "mtime": 1772219120.3475049,
+    "hash": "15819fcf2e5ffcb8cc70d54922605639"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\camera_calibration\\calibrate.py": {
+    "mtime": 1772219120.3475049,
+    "hash": "ae17c9d0dfa29a1777cca5ae6a982fbf"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\camera_calibration\\scale_calibration.py": {
+    "mtime": 1770385327.1291046,
+    "hash": "6cf59b7e83e1a3a5db2ed1f6e21efae0"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\camera_calibration\\test_detection.py": {
+    "mtime": 1770385327.1291046,
+    "hash": "229c497257d5349aec7f77c351c9d74b"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\camera_calibration\\visualize_undistorted.py": {
+    "mtime": 1772219120.3475049,
+    "hash": "52467590de3c3177effb32c886985b7e"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\constants.py": {
+    "mtime": 1770385327.1360283,
+    "hash": "008f88c4e2127335bdfba18149ef46dc"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\interpolation.py": {
+    "mtime": 1770385327.1375642,
+    "hash": "5474b1c862a863c1ba7a9609969ccb60"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\parse_urdf_for_kinematics.py": {
+    "mtime": 1770385327.1380775,
+    "hash": "dbbf6afd8a704e62ad237391231c644a"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\rerun.py": {
+    "mtime": 1770385327.1380775,
+    "hash": "7bece60fd345810fe7229a3bc600f8eb"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\__init__.py": {
+    "mtime": 1770385327.1354947,
+    "hash": "88b93cc8abc43fb6c65941fe8438c3ec"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\hardware_config\\parser.py": {
+    "mtime": 1770385327.137054,
+    "hash": "61c807a1a267b759c49a930ced5ec0c8"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\hardware_config\\__init__.py": {
+    "mtime": 1770385327.1365435,
+    "hash": "7ae29b6981ce32c5dec6245b5fd49d15"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\wireless_version\\startup_check.py": {
+    "mtime": 1772219120.3475049,
+    "hash": "acce11d505a19d107f47694b581e6620"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\wireless_version\\update.py": {
+    "mtime": 1772219120.3475049,
+    "hash": "04b39a31311bbcf631cbe7d7418e92c6"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\wireless_version\\update_available.py": {
+    "mtime": 1770385327.1391828,
+    "hash": "11538122295f995294d7105664f5cf14"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\wireless_version\\utils.py": {
+    "mtime": 1770385327.1391828,
+    "hash": "4d496fdbe903697dc05b903cfe2776ad"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\utils\\wireless_version\\__init__.py": {
+    "mtime": 1770385327.1391828,
+    "hash": "16dabaf3eab93d6dcfc4f21363fb7ebe"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\contributing.md": {
+    "mtime": 1778685986.559417,
+    "hash": "afcdf5d87b9e6592732536e521b299a6"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\generate.md": {
+    "mtime": 1778685986.559417,
+    "hash": "7c4194ec4fa80cddee8db5df9d890781"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\index.mdx": {
+    "mtime": 1772219120.2583022,
+    "hash": "cd17ff15424d371e08565a6a726e588a"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\troubleshooting.md": {
+    "mtime": 1772219120.2631354,
+    "hash": "85e1f27ea59404535eeecf6537607251"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\_toctree.yml": {
+    "mtime": 1778685986.559417,
+    "hash": "70e4ca2ae43015f96b6619bcb72c5a1e"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\API\\apps.mdx": {
+    "mtime": 1770385326.8104465,
+    "hash": "73d473e317e9eb73b687c2ae2e0ea7fc"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\API\\daemon.mdx": {
+    "mtime": 1770385326.8204763,
+    "hash": "dbc96163d0813ca00610cf7e8741d799"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\API\\media.mdx": {
+    "mtime": 1772219120.2409658,
+    "hash": "a7554077410f16ba4d4e1019a0becb3f"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\API\\motion.mdx": {
+    "mtime": 1770385326.8204763,
+    "hash": "58ec9b0f3c452e607b2886e068e0c184"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\API\\reachymini.mdx": {
+    "mtime": 1770385326.8204763,
+    "hash": "cd250a7d8eee79a1c2da631db8563634"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\API\\rest-api.mdx": {
+    "mtime": 1778685986.559417,
+    "hash": "9590aca95e7bed40a5d3f94ac84e80f9"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\API\\tools.mdx": {
+    "mtime": 1778685986.559417,
+    "hash": "020986c5f4ddfc213dcf753cb3e54d43"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\API\\utils.mdx": {
+    "mtime": 1770385326.8204763,
+    "hash": "47e9308939bf57e72f7bd10ef759b8f4"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\goto_interpolation_playground.md": {
+    "mtime": 1772219120.2488933,
+    "hash": "18b93dc038b253ca1f301d65657253cb"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\imu.md": {
+    "mtime": 1772219120.2512648,
+    "hash": "288417185afa0b02fcdc398ff5f70992"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\joy_controller.md": {
+    "mtime": 1772219120.2522745,
+    "hash": "44e5291a4051fb8677567b63342fecf9"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\look_at.md": {
+    "mtime": 1770385326.8233874,
+    "hash": "2c6d69692fc906bfdf01dba9c40ca35c"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\minimal_demo.md": {
+    "mtime": 1770385326.8233874,
+    "hash": "2351a00288a691c05f45779937021fcb"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\mini_head_position_gui.md": {
+    "mtime": 1772219120.2522745,
+    "hash": "912fbc045ee673b5ec2763df492cb673"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\reachy_compliant_demo.md": {
+    "mtime": 1772219120.2522745,
+    "hash": "0bf1fe6fa48b9ee493d3658a121de95d"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\recorded_moves.md": {
+    "mtime": 1772219120.2542837,
+    "hash": "46e4901c206d0f31a564aa5d96eb9f92"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\rerun_viewer.md": {
+    "mtime": 1772219120.2542837,
+    "hash": "c8496377d1bf41b048bb7d04593a38a8"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\sequence.md": {
+    "mtime": 1772219120.2542837,
+    "hash": "4b4cf3babcd1fb175521d26c37621fa1"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\sound_doa.md": {
+    "mtime": 1772219120.256293,
+    "hash": "69f9b66bdab22f37bb8370678fc33a90"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\sound_play.md": {
+    "mtime": 1772219120.256293,
+    "hash": "812d75d2b6ded3eaba0ca981a40b8a9b"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\sound_record.md": {
+    "mtime": 1772219120.256293,
+    "hash": "23539d7660729a2ae573ae82265a4610"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\examples\\take_picture.md": {
+    "mtime": 1772219120.2583022,
+    "hash": "83ffdafdc8156c7a5ab0853058c193d0"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini\\development_workflow.md": {
+    "mtime": 1770385326.8233874,
+    "hash": "055258c9e49ee2bbe49fa45e5231c302"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini\\get_started.md": {
+    "mtime": 1770385326.8233874,
+    "hash": "ca647d42c3283d3e08fec512b8fcd48e"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini\\hardware.md": {
+    "mtime": 1770385326.8233874,
+    "hash": "465c2e357856688594c79794964bb1bc"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini\\install_daemon_from_branch.md": {
+    "mtime": 1772219120.2583022,
+    "hash": "22ed356630ad9cf81f0a6f768af15fed"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini\\media_advanced_controls.md": {
+    "mtime": 1770385326.8233874,
+    "hash": "280f1680473cb9c5a5bf79240e61e5ef"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini\\reflash_the_rpi_ISO.md": {
+    "mtime": 1770385326.8309317,
+    "hash": "a7377ffb86461188724ed1e802f6bdc7"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini\\reset.md": {
+    "mtime": 1770385326.8314557,
+    "hash": "43a2553d3e2092a044e7a6b7b1e92775"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini\\usage.md": {
+    "mtime": 1770385326.8314557,
+    "hash": "9d6e50332ead17385e3db210dc91ecef"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini_lite\\get_started.md": {
+    "mtime": 1772219120.2611263,
+    "hash": "77e0083756a41c8654440726fcfbfce5"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini_lite\\hardware.md": {
+    "mtime": 1770385326.8314557,
+    "hash": "24badf49ad7b46ad99d564e3c174f6b1"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini_lite\\media_advanced_controls.md": {
+    "mtime": 1770385326.8314557,
+    "hash": "ab44087ce8c08648f33fb8b6fee80a41"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini_lite\\usage.md": {
+    "mtime": 1770385326.8314557,
+    "hash": "0f4ecbf24a2bf52c91c4f397e0638f99"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\reachy_mini_lite\\wizard.md": {
+    "mtime": 1770385326.8314557,
+    "hash": "17381baf769fb1b5b189b8663416d134"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\platforms\\simulation\\get_started.md": {
+    "mtime": 1772219120.2631354,
+    "hash": "b287cd02c37f854a3189cc25efba60d6"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\SDK\\core-concept.md": {
+    "mtime": 1770385326.8204763,
+    "hash": "04315438bd6c43e755346c44ad728e4b"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\SDK\\gstreamer-installation.md": {
+    "mtime": 1772219120.2425487,
+    "hash": "3a26ab9281ec5a06f69f47aa2ee1305d"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\SDK\\installation.md": {
+    "mtime": 1772219120.2436013,
+    "hash": "6a420f351a73e0b5375556fb540f08f7"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\SDK\\integration.md": {
+    "mtime": 1772219120.2446587,
+    "hash": "b2998b34ef5edbc84c57990efb8ce99a"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\SDK\\javascript-sdk.md": {
+    "mtime": 1772219120.2451904,
+    "hash": "a4fcb857d1bf33d291cf9fd98cc29477"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\SDK\\media-architecture.md": {
+    "mtime": 1770385326.8233874,
+    "hash": "90ff9dbb20e844fd001fd73e1acf9c41"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\SDK\\python-sdk.md": {
+    "mtime": 1772219120.2467725,
+    "hash": "ec1f9068f9106e074f95142669f3d582"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\SDK\\quickstart.md": {
+    "mtime": 1772219120.247825,
+    "hash": "e8facb9ec73e1ff34657aee2e7f5f67e"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\SDK\\readme.md": {
+    "mtime": 1772219120.2488933,
+    "hash": "1d7f59837f8b9b2170535f87131a4ad2"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\troubleshooting\\change_mic_fpc_cable.md": {
+    "mtime": 1772219120.265145,
+    "hash": "2f8803351f107b7ea890f8641656b19f"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\docs\\source\\troubleshooting\\motors_diagnosis.md": {
+    "mtime": 1772219120.265145,
+    "hash": "0b6d44c277fce2ed14effeae4c40f030"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\assets\\config\\hardware_config.yaml": {
+    "mtime": 1770385326.8673732,
+    "hash": "02d0117ede4fdf5a06cceb35f0a95955"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\assets\\firmware\\CHANGELOG.md": {
+    "mtime": 1770385326.8739974,
+    "hash": "0bf451c1094dcc710266b5f278ee0aaa"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\tailwindcss\\README.md": {
+    "mtime": 1770385326.91744,
+    "hash": "2bc164f9e8278a238c1074f881c8a434"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\base.html": {
+    "mtime": 1778685986.5705323,
+    "hash": "372001686b6b0c4a11034160cb52dd28"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\index.html": {
+    "mtime": 1770385326.91744,
+    "hash": "e606113d072ee5047e0e51469d3ea5f9"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\logs.html": {
+    "mtime": 1770385326.91744,
+    "hash": "a81d3d6e854ecaa0ebf8fdd3c38befcf"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\settings.html": {
+    "mtime": 1770385326.9333885,
+    "hash": "fd667c57f012d9879b46eecae112fe2b"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\sections\\apps.html": {
+    "mtime": 1770385326.9303515,
+    "hash": "a774c03f7bc986adc2412285e919b33b"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\sections\\appstore.html": {
+    "mtime": 1770385326.9303515,
+    "hash": "a2be79920cc7601eb41482ad3fa336ab"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\sections\\cache.html": {
+    "mtime": 1770385326.9303515,
+    "hash": "97f3ea7fca3bdb5f1c94704763f3da5b"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\sections\\daemon.html": {
+    "mtime": 1770385326.9303515,
+    "hash": "5c23b787db996d4d3e5ca752c9f3d5a7"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\sections\\move_player.html": {
+    "mtime": 1770385326.9303515,
+    "hash": "55dd12e3f764f7d4946cd546e27d2293"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\sections\\notification.html": {
+    "mtime": 1770385326.9303515,
+    "hash": "08dafcec9f241c2c962e3654d8f38eba"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\sections\\update.html": {
+    "mtime": 1770385326.9333885,
+    "hash": "6008693c5a60b8f559c6e8a765f5d915"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\daemon\\app\\dashboard\\templates\\sections\\wifi.html": {
+    "mtime": 1770385326.9333885,
+    "hash": "c7a69d9ffb3c39329252ede8069a1875"
+  },
+  "C:\\Projekte\\Reachy\\reachy_mini\\src\\reachy_mini\\tools\\camera_calibration\\README.md": {
+    "mtime": 1770385327.1291046,
+    "hash": "39e0af1d8eeecf46b1d4441da2a7f799"
+  }
+}

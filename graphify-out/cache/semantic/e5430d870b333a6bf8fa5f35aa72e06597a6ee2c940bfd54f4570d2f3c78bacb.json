@@ -1,0 +1,1 @@
+{"nodes": [{"id": "tools.camera_calibration.scale_calibration", "label": "scale_calibration for resolutions", "file_type": "code", "source_file": "src/reachy_mini/tools/camera_calibration/scale_calibration.py", "source_location": null, "source_url": null, "captured_at": null, "author": null, "contributor": null}], "edges": [], "hyperedges": []}

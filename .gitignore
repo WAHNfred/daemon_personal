@@ -270,8 +270,8 @@ src/reachy_mini/tools/camera_calibration/*.yaml
 .claude/settings.local.json
 .claude/worktrees/
 
-# graphify-Output (regenerierbar, groß)
-graphify-out/
+# graphify-Output: Root-Ordner ist als Knowledge Graph versioniert (siehe CLAUDE.md).
+# Nur der verlegte Output unter src/ bleibt ignoriert — Artefakt eines fehlgeleiteten --update.
 src/reachy_mini/graphify-out/
 
 # Lokale Hardware-/IoT-Konfigs
